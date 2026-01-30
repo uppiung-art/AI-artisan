@@ -4,7 +4,7 @@ import { useState } from 'react';
 import skillsData from '../data/skills.json';
 
 const Skills = () => {
-  const [activeCategory, setActiveCategory] = useState('Frontend');
+  const [activeCategory, setActiveCategory] = useState('조직문화');
 
   const SkillBar = ({ skill }: { skill: { name: string; level: number; experience: string } }) => (
     <div className="mb-6">
@@ -31,10 +31,10 @@ const Skills = () => {
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
           <h2 className="text-3xl sm:text-4xl font-bold text-foreground mb-4">
-            Skills & Technologies
+            Skills & Expertise
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            다양한 기술 스택으로 완성도 높은 웹 서비스를 구현합니다
+            조직문화 혁신과 구성원 경험 개선을 위한 전문 역량입니다
           </p>
         </div>
 
@@ -79,23 +79,23 @@ const Skills = () => {
               지속적인 학습과 성장
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              빠르게 변화하는 웹 기술 트렌드에 발맞춰 지속적으로 학습하고 있습니다. 
-              새로운 기술을 적극적으로 탐구하며, 실제 프로젝트에 적용해보는 것을 즐깁니다.
+              빠르게 변화하는 HR 트렌드와 조직문화 이론을 지속적으로 학습하고 있습니다.
+              새로운 방법론을 적극적으로 탐구하며, 실제 조직에 적용해보는 것을 즐깁니다.
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               {[
-                'Next.js 14',
-                'React Server Components',
-                'Tailwind CSS',
-                'TypeScript 5.0',
-                'Prisma',
-                'tRPC',
-                'Framer Motion',
-                'Zustand'
+                '조직개발(OD)',
+                '변화관리',
+                '애자일 HR',
+                'People Analytics',
+                'DEI(다양성/형평성/포용성)',
+                '직원경험(EX)',
+                '심리적 안전감',
+                'OKR'
               ].map((tech) => (
                 <span
                   key={tech}
-                  className="px-4 py-2 bg-accent text-accent-foreground rounded-lg text-sm font-medium 
+                  className="px-4 py-2 bg-accent text-accent-foreground rounded-lg text-sm font-medium
                            hover:bg-primary hover:text-primary-foreground transition-colors cursor-default"
                 >
                   {tech}

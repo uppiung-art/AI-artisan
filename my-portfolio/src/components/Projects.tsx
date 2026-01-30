@@ -145,7 +145,7 @@ const Projects = () => {
             Featured Projects
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            다양한 기술과 창의적인 아이디어로 완성한 프로젝트들입니다
+            조직문화 혁신과 구성원 경험 개선을 위해 진행한 프로젝트들입니다
           </p>
         </div>
 
@@ -223,22 +223,20 @@ const Projects = () => {
         <div className="mt-16 text-center">
           <div className="bg-card rounded-lg p-8 card-shadow max-w-3xl mx-auto">
             <h3 className="text-xl font-semibold text-card-foreground mb-4">
-              더 많은 프로젝트
+              협업 문의
             </h3>
             <p className="text-muted-foreground leading-relaxed mb-6">
-              GitHub에서 더 많은 프로젝트와 오픈소스 기여 내역을 확인하실 수 있습니다. 
-              다양한 실험적 프로젝트와 학습 과정도 공유하고 있습니다.
+              조직문화 진단, 리더십 교육, 변화관리 등 다양한 HR 프로젝트에 대해
+              상담을 원하시면 연락주세요. 귀사의 성장을 함께 만들어가겠습니다.
             </p>
             <a
-              href="https://github.com"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center px-6 py-3 bg-foreground text-background 
+              href="#contact"
+              className="inline-flex items-center px-6 py-3 bg-foreground text-background
                        rounded-lg font-medium hover:bg-foreground/90 transition-colors focus-ring"
             >
-              GitHub 방문하기
+              연락하기
               <svg className="w-4 h-4 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" />
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 4.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
               </svg>
             </a>
           </div>
